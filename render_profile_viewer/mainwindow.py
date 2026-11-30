@@ -1056,7 +1056,7 @@ class MyWindow(QtWidgets.QMainWindow):
         self.process_weeks = True
         self.current_test_name = None
 
-        self.work_directory = os.path.join(os.environ["HOME"], "render_profile_viewer")
+        self.work_directory = os.path.join(os.path.expanduser("~"), "render_profile_viewer")
         if not os.path.exists(self.work_directory):
             os.makedirs(self.work_directory)
 
